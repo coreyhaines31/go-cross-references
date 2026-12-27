@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
+          # No dependencies, so no go.sum and nothing to cache.
+          cache: false
 
       - name: Check formatting
         run: |
